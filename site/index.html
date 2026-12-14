@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TestAI - Laboratório de Testes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>TestAI</h1>
+        <p>Laboratório de testes de software</p>
+    </header>
+
+    <main class="container">
+        <section class="login">
+            <h2>Área de acesso</h2>
+            <p>Experimente realizar o login.</p>
+
+            <form id="form-login">
+                <label for="email">E-mail</label>
+                <input
+                    type="email"
+                    id="email"
+                    data-testid="campo-email"
+                    placeholder="Digite seu e-mail"
+                >
+
+                <label for="senha">Senha</label>
+                <input
+                    type="password"
+                    id="senha"
+                    data-testid="campo-senha"
+                    placeholder="Digite sua senha"
+                >
+
+               <button id="btn-login" data-testid="botao-login"></button>
+                    Entrar
+                </button>
+            </form>
+
+            <p id="mensagem" data-testid="mensagem" aria-live="polite"></p>
+        </section>
+
+        <section class="instructions">
+            <h2>Desafio de testes</h2>
+            <p>Teste o sistema e observe os resultados.</p>
+            <ul>
+                <li>Teste com os dados corretos.</li>
+                <li>Teste com uma senha incorreta.</li>
+                <li>Teste deixando os campos vazios.</li>
+            </ul>
+            <p><strong>Usuário de demonstração:</strong> aluno@teste.com</p>
+            <p><strong>Senha de demonstração:</strong> 123456</p>
+        </section>
+    </main>
+
+    <footer>
+        Projeto acadêmico de testes de software - TestAI
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
