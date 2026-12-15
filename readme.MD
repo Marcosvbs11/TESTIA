@@ -28,7 +28,7 @@ Projeto prático acadêmico que demonstra a execução de testes automatizados f
 No terminal (WSL ou PowerShell), clone o projeto e entre na pasta raiz:
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/Marcosvbs11/TESTIA.git
 cd TESTIA
 ```
 
